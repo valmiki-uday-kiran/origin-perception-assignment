@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+src/venv/
+
+# OS junk
+.DS_Store

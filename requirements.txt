@@ -1,0 +1,4 @@
+numpy
+scipy
+opencv-python
+rosbag2-py

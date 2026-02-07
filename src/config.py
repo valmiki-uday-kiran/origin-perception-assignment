@@ -1,0 +1,15 @@
+
+import numpy as np
+
+FX = 525.0
+FY = 525.0
+CX = 319.5
+CY = 239.5
+
+
+RANSAC_ITERS = 1500
+PLANE_THRESH = 0.025
+MIN_PLANE_POINTS = 120
+
+
+CAMERA_NORMAL = np.array([0, 0, 1])
